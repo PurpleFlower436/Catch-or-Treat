@@ -32,7 +32,7 @@ class TitleScreen extends Phaser.Scene {
         
         this.instructions = this.add.text(90, 260, 'Use the left and right arrow keys \nto move!', {fontSize: 22});
 
-        this.movie_reward = this.add.text(90, 280, 'You will get a personalized Halloween movie recommendation based on your score at the end!', {fontSize: 23});
+        this.movie_reward = this.add.text(90, 250, 'You will get a personalized Halloween movie recommendation based on your score at the end!', {fontSize: 23});
         
         this.add.text(230, 330, 'Start', {fontSize: '30px', fill:'#2A1208', backgroundColor: '#FFB02E'})
         .setPadding(30)
