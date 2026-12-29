@@ -9,8 +9,7 @@ https://purpleflower436.github.io/Catch-or-Treat/
 
 ## Demo
 
-
-https://github.com/user-attachments/assets/df3d160e-d6bc-4d9e-a9c6-83ac74afefce
+https://github.com/user-attachments/assets/8d999403-d132-4ff2-86a5-e1408f7bf464
 
 
 
