@@ -28,9 +28,11 @@ class TitleScreen extends Phaser.Scene {
         this.game_over_panel = this.add.rectangle(300, 270, 450, 450, 0x2E1B4A);
         this.game_title = this.add.text(90, 170, 'CATCH OR TREAT', {fontSize: 50, color: '#FFB02E'});
         
-        this.subheading = this.add.text(100, 220, 'Catch the candy, dodge the raisins!', {fontSize: 20}); 
+        this.subheading = this.add.text(100, 220, 'Catch the candy, dodge the raisins and apples!', {fontSize: 20}); 
         
         this.instructions = this.add.text(90, 260, 'Use the left and right arrow keys \nto move!', {fontSize: 22});
+
+        this.movie_reward = this.add.text(90, 280, 'You will get a personalized Halloween movie recommendation based on your score at the end!', {fontSize: 23});
         
         this.add.text(230, 330, 'Start', {fontSize: '30px', fill:'#2A1208', backgroundColor: '#FFB02E'})
         .setPadding(30)
